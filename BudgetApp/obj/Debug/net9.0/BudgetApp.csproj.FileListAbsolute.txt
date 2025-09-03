@@ -1,0 +1,14 @@
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/bin/Debug/net9.0/BudgetApp
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/bin/Debug/net9.0/BudgetApp.deps.json
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/bin/Debug/net9.0/BudgetApp.runtimeconfig.json
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/bin/Debug/net9.0/BudgetApp.dll
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/bin/Debug/net9.0/BudgetApp.pdb
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.AssemblyInfoInputs.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.AssemblyInfo.cs
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.csproj.CoreCompileInputs.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.dll
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/refint/BudgetApp.dll
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.pdb
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.genruntimeconfig.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/ref/BudgetApp.dll

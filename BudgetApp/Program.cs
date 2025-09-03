@@ -27,6 +27,7 @@ class Program
             Console.WriteLine("9. Pokaż przychody");
             Console.WriteLine("10. Eksport danych do pliku CSV");
             Console.WriteLine("11. Wyjście");
+            Console.WriteLine("TEST TEST TEST TEST");
             Console.Write("Wybierz opcję: ");
 
             string choice = Console.ReadLine() ?? "";

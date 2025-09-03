@@ -1,0 +1,8 @@
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/BudgetGui.csproj.AssemblyReference.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/Avalonia/resources
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/BudgetGui.GeneratedMSBuildEditorConfig.editorconfig
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/BudgetGui.AssemblyInfoInputs.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/BudgetGui.AssemblyInfo.cs
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/BudgetGui.csproj.CoreCompileInputs.cache
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetGui/obj/Debug/net9.0/BudgetGui.sourcelink.json

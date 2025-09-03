@@ -12,3 +12,4 @@
 /home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.pdb
 /home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.genruntimeconfig.cache
 /home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/ref/BudgetApp.dll
+/home/krzysztofwatorek/Dokumenty/PROGRAMOWANIE/BudgetManager/BudgetApp/obj/Debug/net9.0/BudgetApp.sourcelink.json
